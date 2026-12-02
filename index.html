@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create and download QR codes for links and text with QUICKQR.">
+    <title>QUICKQR - QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">QUICK<span>QR</span></a>
+        <span class="header-label">QR CODE GENERATOR</span>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <p class="eyebrow">SIMPLE> FAST> FREE.</p>
+            <h1>Make a QR code<br>in seconds.</h1>
+            <p class="intro-text">
+                Turn any link or text into a QR code you can download and share.
+            </p>
+        </section>
+
+        <section class="generator">
+
+            <div class="controls">
+
+                <div class="field">
+                    <label for="contentType">Content type</label>
+                    <select id="contentTYPE">
+                        <option value="url">Website URL</option>
+                        <option value="text">Plain text</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="qrContent">Your content</label>
+                    <textarea
+                       id="qrContent"
+                       placeholder="https://example.com"
+                       rows="4"
+                       maxlength="2000"
+                    ></textarea>
+                    <div class="field-footer">
+                        <span id="inputHint">Enter the website address you want to share.</span>
+                        <span id="charCount">0 / 2000</span>
+                    </div>
+                </div>
+
+                <div class="option-heading">
+                    <h2>Customise</h2>
+                    <span>Optional</span>
+                </div>
+
+                <div clas="colour-options">
+                    <div class="field>">
+                        <label for="foregroundColor">QR colour</label>
+                        <div class="colour-picker">
+                            <input type="color" id="foregroundColor" value="#202820">
+                            <span id="foregroundValue">#202820</span>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="backgroundColor">Background</label>
+                        <div class="color-picker">
+                            <input type="color" id="backgroundColor" value="ffffff">
+                            <span id="backroundValue">#FFFFFF</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="qrSize">QR code size</label>
+                    <select id="qrSize">
+                        <option value="180">Small (180 * 180)</option>
+                        <option value="240" selected>Medium (240 * 240)</option>
+                        <option value="320">Large (320 * 320)</option>
+                        <option value="400">Extra large (400 * 400)</option>
+                    </select>
+                </div>
+
+                <button id="generateBtn" class="generate-btn">
+                    Generate QR code
+                </button>
+
+                <p id="errorMessage" class="error-message" role="alert"></p>
+
+            </div>
+
+            <div class="preview-panel">
+
+                <div class="preview-heading">
+                    <h2>Your QR code</h2>
+                    <span id="previewStatus">Waiting for content</span>
+                </div>
+
+                <div class="qr-preview">
+                    <div id="qrPlaceholder" class="qr-placeholder">
+                        <div class="placeholder-icon"></div>
+                        <p Your QR code will appear here.></p>
+                    </div>
+
+                    <div id="qrcode" class="qr-code"></div>
+                </div>
+
+                <p class="preview-note">
+                    Scan with your phone camera to test your QR code.
+                </p>
+
+                <div class="preview-actions">
+                    <button id="downloadBtn" class="download-btn" disabled>
+                        Download PNG
+                    </button>
+
+                    <button id="copyBtn" class="copy-btn" disable>
+                        Copy content
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <span>QUICKQR</span>
+            <span>Made for everyday use.</span>
+        </footer>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
