@@ -30,7 +30,7 @@
 
                 <div class="field">
                     <label for="contentType">Content type</label>
-                    <select id="contentTYPE">
+                    <select id="contentType">
                         <option value="url">Website URL</option>
                         <option value="text">Plain text</option>
                     </select>
@@ -55,8 +55,8 @@
                     <span>Optional</span>
                 </div>
 
-                <div clas="colour-options">
-                    <div class="field>">
+                <div class="colour-options">
+                    <div class="field">
                         <label for="foregroundColor">QR colour</label>
                         <div class="colour-picker">
                             <input type="color" id="foregroundColor" value="#202820">
@@ -66,9 +66,9 @@
 
                     <div class="field">
                         <label for="backgroundColor">Background</label>
-                        <div class="color-picker">
-                            <input type="color" id="backgroundColor" value="ffffff">
-                            <span id="backroundValue">#FFFFFF</span>
+                        <div class="colour-picker">
+                            <input type="color" id="backgroundColor" value="#ffffff">
+                            <span id="backgroundValue">#FFFFFF</span>
                         </div>
                     </div>
                 </div>
@@ -101,10 +101,10 @@
                 <div class="qr-preview">
                     <div id="qrPlaceholder" class="qr-placeholder">
                         <div class="placeholder-icon"></div>
-                        <p Your QR code will appear here.></p>
+                        <p>Your QR code will appear here.</p>
                     </div>
 
-                    <div id="qrcode" class="qr-code"></div>
+                    <div id="qrCode" class="qr-code"></div>
                 </div>
 
                 <p class="preview-note">
@@ -116,7 +116,7 @@
                         Download PNG
                     </button>
 
-                    <button id="copyBtn" class="copy-btn" disable>
+                    <button id="copyBtn" class="copy-btn" disabled>
                         Copy content
                     </button>
                 </div>
